@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valeria Silvia Castro Flores- Diseñadora Gráfica</title>
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Externo -->
+     <link rel="stylesheet" href="https://public.codepenassets.com/css/reset-2.0.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/flower.css">
+</head>
+<body>
+    <!-- ============================================
+         HEADER Y NAVEGACIÓN
+         ============================================ -->
+    <header>
+        <div class="header-container">
+            <div class="logo">VS Diseñadora</div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#logros">Logros</a></li>
+                    <li><a href="#trabajos">Trabajos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============================================
+             HERO SECTION CON PARALLAX AVANZADO
+             ============================================ -->
+        <section id="hero" class="hero-section ">
+            <!-- Contenedor de parallax -->
+             <div id="blossom_container"></div>
+            <div class="parallax-container">
+                
+                <!-- Capa de fondo 3 -->
+                <div class="parallax-layer layer-3" data-depth="0.7">
+                    <img src="img/works/Mesa de trabajo 1.png" alt="Design 2">
+                </div>
+                
+                <!-- Overlay oscuro -->
+                <div class="parallax-overlay"></div>
+            </div>
+            
+            <!-- Contenido principal -->
+            <div class="hero-content" id="heroContent">
+                <div class="hero-text-wrapper">
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">Valeria Silvia </h1>
+                    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">Diseñadora Gráfica</p>
+                    <p class="hero-description" data-aos="fade-up" data-aos-delay="600">Contadora General enfocada en negocios pequeños</p>
+                    <p class="hero-tagline" data-aos="fade-up" data-aos-delay="800">Transformando ideas en diseños que inspiran y comunican</p>
+                    <a href="#trabajos" class="cta-button" data-aos="fade-up" data-aos-delay="1000">
+                        <span>Ver mis Trabajos</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Geometría decorativa -->
+            <div class="geometric-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            
+            <!-- Indicador de scroll -->
+            <div class="scroll-down" id="scrollDown">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <div class="arrow">
+                    <span></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             LOGROS
+             ============================================ -->
+        <section id="logros">
+            <h2 class="section-title">Logros y Reconocimientos</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card fade-in">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Premio Internacional</h3>
+                    <p>International Design Award 2023</p>
+                </div>
+                <div class="achievement-card fade-in">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Certificaciones</h3>
+                    <p>Adobe Creative Suite Master</p>
+                </div>
+                <div class="achievement-card fade-in">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>100+ Proyectos</h3>
+                    <p>Completados exitosamente</p>
+                </div>
+                <div class="achievement-card fade-in">
+                    <i class="fas fa-star"></i>
+                    <h3>Calificación 4.9/5</h3>
+                    <p>Satisfacción de clientes</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             GALERÍA DE TRABAJOS
+             ============================================ -->
+        <section id="trabajos">
+            <h2 class="section-title">Trabajos Realizados</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item fade-in">
+                    <img src="./img/works/portada de libro Valeria.jpg" alt="Proyecto 1">
+                    <div class="portfolio-overlay">
+                        <h3>Diseño de portada de un libro</h3>
+                        <p>El eco del reloj sin manecillas</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="./img/works/PORTADA.jpg" alt="Proyecto 2">
+                    <div class="portfolio-overlay">
+                        <h3>Diseño de portada de un disco</h3>
+                        <p>Disco de Michael Jackson</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="./img/works/violeta.jpg" width="20px" height="20px" alt="Proyecto 3">
+                    <div class="portfolio-overlay">
+                        <h3>Identidad Visual</h3>
+                        <p>Marca Valika</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=400&h=300&fit=crop" alt="Proyecto 4">
+                    <div class="portfolio-overlay">
+                        <h3>Ilustraciones Personalizadas</h3>
+                        <p>Diseño de caracteres y vectores únicos</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=400&h=300&fit=crop" alt="Proyecto 5">
+                    <div class="portfolio-overlay">
+                        <h3>Diseño Editorial</h3>
+                        <p>Revistas y materiales editorial impresos</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1550439062-2ab7090f3cb3?w=400&h=300&fit=crop" alt="Proyecto 6">
+                    <div class="portfolio-overlay">
+                        <h3>UI/UX Design</h3>
+                        <p>Interfaces modernas y experiencias de usuario</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             PROYECTOS EN CAMINO
+             ============================================ -->
+        <section id="proyectos">
+            <h2 class="section-title">Proyectos en Desarrollo</h2>
+            <div class="projects-grid">
+                <div class="project-card fade-in">
+                    <h3>🎨 Rebranding Corporativo</h3>
+                    <p>Rediseño completo de identidad visual para multinacional de retail. Incluye manual de marca, aplicaciones digitales y materiales impresos.</p>
+                    <span class="project-status">En progreso 60%</span>
+                </div>
+                <div class="project-card fade-in">
+                    <h3>📱 App Móvil de Educación</h3>
+                    <p>Diseño de interfaz completa para plataforma de aprendizaje interactivo. Enfoque en UX/UI moderno y accesibilidad.</p>
+                    <span class="project-status">Planificación</span>
+                </div>
+                <div class="project-card fade-in">
+                    <h3>🎬 Animación Corporativa</h3>
+                    <p>Producción de video animado para presentación de empresa. Motion graphics y animación de caracteres 3D.</p>
+                    <span class="project-status">Pre-producción</span>
+                </div>
+                <div class="project-card fade-in">
+                    <h3>🌐 Identidad Web 3.0</h3>
+                    <p>Exploración de diseño para metaverso. Creación de avatares personalizados y entornos virtuales innovadores.</p>
+                    <span class="project-status">Investigación</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             HABILIDADES Y HERRAMIENTAS
+             ============================================ -->
+        <section id="habilidades">
+            <h2 class="section-title">Habilidades y Herramientas</h2>
+            
+            <div class="skills-container">
+                <div>
+                    <div class="skill-item fade-in">
+                        <div class="skill-name">
+                            <span>Photoshop</span>
+                            <span>40%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 50%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item fade-in">
+                        <div class="skill-name">
+                            <span>Illustrator</span>
+                            <span>50%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item fade-in">
+                        <div class="skill-name">
+                            <span>Canva</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 92%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="skill-item fade-in">
+                        <div class="skill-name">
+                            <span>InDesign</span>
+                            <span>20%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 88%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item fade-in">
+                        <div class="skill-name">
+                            <span>Blender</span>
+                            <span>15%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item fade-in">
+                        <div class="skill-name">
+                            <span>UI/UX Design</span>
+                            <span>93%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 93%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tools-icons">
+                <div class="tool-icon fade-in">
+                    <i class="fab fa-adobe"></i>
+                    <p>Photoshop</p>
+                </div>
+                <div class="tool-icon fade-in">
+                    <i class="fab fa-adobe"></i>
+                    <p>Illustrator</p>
+                </div>
+                <div class="tool-icon fade-in">
+                    <i class="fas fa-palette"></i>
+                    <p>Figma</p>
+                </div>
+                <div class="tool-icon fade-in">
+                    <i class="fab fa-adobe"></i>
+                    <p>InDesign</p>
+                </div>
+                <div class="tool-icon fade-in">
+                    <i class="fab fa-adobe"></i>
+                    <p>After Effects</p>
+                </div>
+                <div class="tool-icon fade-in">
+                    <i class="fas fa-video"></i>
+                    <p>Premiere Pro</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             TESTIMONIOS
+             ============================================ -->
+        <section id="testimonios">
+            <h2 class="section-title">Testimonios de Clientes</h2>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-card active fade-in">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Valeria es una profesional excepcional. El diseño que creó para nuestra marca superó todas nuestras expectativas. Su comprensión de nuestros valores y su creatividad son incomparables."
+                    </p>
+                    <p class="testimonial-author">~ Carlos López, CEO TechStart Solutions</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Trabajar con María fue una experiencia increíble. Entregó todo a tiempo, fue muy comunicativa y los resultados fueron exactamente lo que necesitábamos para nuestro producto."
+                    </p>
+                    <p class="testimonial-author">~ Laura Martínez, Directora de Marketing Cosmética Línea Premium</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "María entiende perfectamente el mundo del branding digital. Su trabajo en redes sociales incrementó nuestro engagement en un 250%. Altamente recomendada."
+                    </p>
+                    <p class="testimonial-author">~ Juan García, Gerente de Redes Sociales E-commerce Hub</p>
+                </div>
+            </div>
+
+            <div class="carousel-controls">
+                <button class="carousel-btn" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="carousel-dots">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+        </section>
+
+        <!-- ============================================
+             CONTACTO
+             ============================================ -->
+        <section id="contacto">
+            <h2 class="section-title">Contacto</h2>
+            
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://behance.net" target="_blank" class="social-link" title="Behance">
+                    <i class="fab fa-behance"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://dribbble.com" target="_blank" class="social-link" title="Dribbble">
+                    <i class="fab fa-dribbble"></i>
+                </a>
+            </div>
+
+            <div class="contact-container">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Asunto</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer>
+        <p>&copy; <span id="year"></span> Valeria Silvia Castro Flores - Diseñadora Gráfica. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- JavaScript Externo -->
+    <script src="files/script.js"></script>
+    <script src="files/flower.js"></script>
+</body>
+</html>
